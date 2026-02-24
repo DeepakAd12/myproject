@@ -1,0 +1,18 @@
+#virtual environment
+venv/
+
+# Environment variables
+.env
+ 
+#DataBase
+db.sqlite3
+
+#python cache
+__pycache__/
+ 
+#VS code
+.vscode/
+
+#OS generated files
+.DS_Store
+Thumbs.db
